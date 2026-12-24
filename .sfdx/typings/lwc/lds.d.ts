@@ -1,4 +1,4 @@
-declare module 'lightning/uiListApi' {
+declare module 'lightning/uiListApi' {   change
     /**
      * Identifier for an object.
      */
