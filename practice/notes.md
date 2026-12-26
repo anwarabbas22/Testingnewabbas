@@ -11,8 +11,15 @@ Today I practiced Git.
 // cherry pick
 // need to merge the changes using cherry pick
 // dinner
+<<<<<<< Updated upstream
 <<<<<<< HEAD
 =======
 //remove
 >>>>>>> local
 >>>>>>> feature/your-feature-2211
+=======
+//remove
+>>>>>>> Stashed changes//
+
+///remove
+
